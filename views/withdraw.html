@@ -1,0 +1,29 @@
+<div class="card">
+    <h3>Withdraw Money</h3>
+
+    <info-box title="Info:" message="Amount must be in multiples of 100. Max Rs. 10,000 per day."></info-box>
+
+    <!-- quick amount buttons using ng-repeat -->
+    <div class="quick-btns">
+        <span>Quick Select:</span>
+        <button class="btn-quick" ng-repeat="q in quickAmounts" ng-click="setAmount(q)">
+            Rs. {{q}}
+        </button>
+    </div>
+
+    <label for="withdrawAmt">Or Enter Amount (Rs.):</label>
+    <input type="number" id="withdrawAmt" ng-model="amount" placeholder="Enter amount to withdraw" />
+
+    <button class="btn-primary" ng-click="withdrawMoney()">Withdraw</button>
+
+    <div class="success" ng-show="successMsg">
+        ✔ {{successMsg}}
+    </div>
+
+    <div class="error" ng-show="errorMsg">
+        ✖ {{errorMsg}}
+    </div>
+
+    <br>
+    <a href="#!/home"><button class="back-btn">← Back to Home</button></a>
+</div>

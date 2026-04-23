@@ -1,0 +1,18 @@
+<div class="card">
+    <h3>Balance Enquiry</h3>
+
+    <p style="font-size: 14px; margin-bottom: 15px; color: #555;">Click the button below to check your account balance.</p>
+
+    <button class="btn-primary" ng-click="checkBalance()">Check Balance</button>
+
+    <!-- ng-show will hide this div until button is clicked -->
+    <div class="balance-box" ng-show="showBalance">
+        <p>Account Holder : <strong>{{accountInfo.name}}</strong></p>
+        <p>Account Number : <strong>{{accountInfo.accountNumber}}</strong></p>
+        <p>Available Balance :</p>
+        <div class="balance-amount">Rs. {{balance}}</div>
+    </div>
+
+    <br>
+    <a href="#!/home"><button class="back-btn">← Back to Home</button></a>
+</div>

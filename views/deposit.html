@@ -1,0 +1,24 @@
+<div class="card">
+    <h3>Deposit Money</h3>
+
+    <info-box title="Info:" message="Maximum deposit per transaction is Rs. 50,000"></info-box>
+
+    <label for="depositAmt">Enter Amount (Rs.):</label>
+    <input type="number" id="depositAmt" ng-model="amount" placeholder="Enter amount to deposit" />
+
+    <button class="btn-success" ng-click="depositMoney()">Deposit</button>
+    <button class="btn-secondary" ng-click="clearFields()">Clear</button>
+
+    <!-- success message - only shows when successMsg is not empty -->
+    <div class="success" ng-show="successMsg">
+        ✔ {{successMsg}}
+    </div>
+
+    <!-- error message - only shows when errorMsg is not empty -->
+    <div class="error" ng-show="errorMsg">
+        ✖ {{errorMsg}}
+    </div>
+
+    <br>
+    <a href="#!/home"><button class="back-btn">← Back to Home</button></a>
+</div>

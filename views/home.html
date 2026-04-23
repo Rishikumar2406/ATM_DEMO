@@ -1,0 +1,42 @@
+<div class="card">
+    <h3>Welcome to ATM</h3>
+
+    <!-- using my custom directive here -->
+    <info-box title="Note:" message="This ATM is for demonstration purpose only. Please select an option below."></info-box>
+
+    <div class="account-info">
+        <p>Account Holder : <span>{{accountName}}</span></p>
+        <p>Account Number : <span>{{accountNumber}}</span></p>
+    </div>
+
+    <br>
+
+    <!-- 2x2 button grid - centered on the page -->
+    <div class="menu-grid">
+        <a href="#!/deposit">
+            <button class="menu-btn btn-deposit">
+                <span class="btn-icon">⬆</span>
+                <span class="btn-label">Deposit</span>
+            </button>
+        </a>
+        <a href="#!/withdraw">
+            <button class="menu-btn btn-withdraw">
+                <span class="btn-icon">⬇</span>
+                <span class="btn-label">Withdraw</span>
+            </button>
+        </a>
+        <a href="#!/balance">
+            <button class="menu-btn btn-balance">
+                <span class="btn-icon">₹</span>
+                <span class="btn-label">Balance Enquiry</span>
+            </button>
+        </a>
+        <a href="#!/ministatement">
+            <button class="menu-btn btn-statement">
+                <span class="btn-icon">📄</span>
+                <span class="btn-label">Mini Statement</span>
+            </button>
+        </a>
+    </div>
+</div>
+

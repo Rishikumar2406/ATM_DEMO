@@ -1,0 +1,42 @@
+<div class="card">
+    <h3>Mini Statement</h3>
+
+    <info-box title="Note:" message="Showing last 5 transactions only."></info-box>
+
+    <button class="btn-primary" ng-click="getStatement()">Get Statement</button>
+
+    <div ng-show="showStatement">
+
+        <!-- ng-if to check if there are transactions -->
+        <div ng-if="transactions.length == 0">
+            <p style="margin-top: 15px; font-size: 14px; color: #888;">No transactions found.</p>
+        </div>
+
+        <div ng-if="transactions.length > 0">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Type</th>
+                        <th>Amount (Rs.)</th>
+                        <th>Remark</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- ng-repeat to loop through transactions -->
+                    <tr ng-repeat="txn in transactions"
+                        ng-class="{'credit-row': txn.type == 'Credit', 'debit-row': txn.type == 'Debit'}">
+                        <td>{{txn.date}}</td>
+                        <td>{{txn.type}}</td>
+                        <td>{{txn.amount}}</td>
+                        <td>{{txn.note}}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+    <br>
+    <a href="#!/home"><button class="back-btn">← Back to Home</button></a>
+</div>
